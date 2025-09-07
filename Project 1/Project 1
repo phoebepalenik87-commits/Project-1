@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html> 
+	<head>
+		<title>Project 1</title>
+</head>
+<body>
+	<h1>Phoebe Palenik</h1>
+	<h2>About Me</h2>
+	<p>Hello! I am currently a student at Valencia College majoring in Computer Programming and analysis</p>
+	<p>In my free time, I enjoy spending my time in antique stores and gaming with friends</p>
+	<img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FValencia_College&psig=AOvVaw2-HBaz27oPkKtP3wf3UnLT&ust=1757305278733000&source=images&cd=vfe&opi=89978449&ved=0CBYQjRxqFwoTCJDYuLrmxY8DFQAAAAAdAAAAABAU" alt="Valencia College logo">
+	<a href="ValenciaCollege.edu">Valencia College Webpage Here!</a>
+</body>
+</html>
